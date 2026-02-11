@@ -18,15 +18,15 @@ Landora is a full-stack real estate management platform featuring:
 
 ## 👨‍💻 Developers
 
-**Rao Zohaib**
-- Email: raozohaibofficial06@gmail.com
-- Phone: +92 303 7550673
-- GitHub: [Rao-Zohaib06](https://github.com/Rao-Zohaib06)
-
 **Muhammad Ihtisham Sajjad**
 - Email: ihtishamsajjad670@gmail.com
 - Phone: +92 308 9005419
 - GitHub: [ihtisam535](https://github.com/ihtisham535)
+
+**Rao Zohaib**
+- Email: raozohaibofficial06@gmail.com
+- Phone: +92 303 7550673
+- GitHub: [Rao-Zohaib06](https://github.com/Rao-Zohaib06)
 
 ## 🚀 Tech Stack
 
@@ -296,9 +296,9 @@ The application is fully responsive and optimized for:
 
 ## 🤝 Contributing
 
-This is a personal project by Rao Zohaib. For inquiries or collaboration:
-- Email: raozohaibofficial06@gmail.com
-- Phone: +92 303 7550673
+This is a personal project by Ihtisham Sajjad. For inquiries or collaboration:
+- Email: ihtishamsajjad670@gmail.com
+- Phone: +92 308 9005419
 
 ## 📝 License
 
@@ -312,6 +312,6 @@ MIT License - feel free to use this project for learning and personal purposes.
 
 ---
 
-**© 2024-2025 Landora. Developed by Rao Zohaib,Ihtisham. All rights reserved.**
+**© 2024-2025 Landora. Developed by Ihtisham Sajjad, Rao Zohaib,. All rights reserved.**
 
 *Zameen ka Har Raaz, Landora Ke Pass* 🏡
